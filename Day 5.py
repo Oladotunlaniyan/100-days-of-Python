@@ -1,3 +1,38 @@
+#For loop
+fruits = ["Apple", "Banana", "Orange", "Mango"]
+
+for fruit in fruits:
+    print(fruit)
+
+# Highest score
+student_scores = [78, 65, 89, 86, 55, 91, 64, 89]
+
+highest_score = 0
+
+for score in student_scores:
+    if score > highest_score:
+        highest_score = score
+
+print(f"The highest score is: {highest_score}")
+
+
+# FizzBuzz task
+for number in range(1, 101):
+
+    if number % 3 == 0 and number % 5 == 0:
+        print("FizzBuzz")
+
+    elif number % 3 == 0:
+        print("Fizz")
+
+    elif number % 5 == 0:
+        print("Buzz")
+
+    else:
+        print(number)
+
+# Password generator
+
 import random
 
 letters = [
