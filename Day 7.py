@@ -1,8 +1,8 @@
 import random
 
 # Hangman Game
+from hangman_words import world_list
 
-word_list = ["aardvark", "baboon", "camel"]
 chosen_word = random.choice(word_list)  # The computer chooses a random word
 
 print(chosen_word)  # Shows the chosen word (remove this when playing)
@@ -17,6 +17,9 @@ for position in range(word_length):
 
 game_over = False
 correct_letters = []
+if guess in correct_letters:
+    print(f"You have already guessed {guess}")
+
 
 lives = 6
 
